@@ -136,7 +136,7 @@ environments if desired.
 When built-in functions in Altis exist, they should be preferred over using PHP or third-party code.
 
 This includes functionality like making remote requests via cURL, which should instead use
-the [HTTP API](https://developer.wordpress.org/apis/handbook/http/). This ensures that remote requests appear in debugging tooling
+the [HTTP API](https://developer.wordpress.org/apis/making-http-requests/). This ensures that remote requests appear in debugging tooling
 and logging.
 
 ### Do not use deprecated functions {#no-deprecated}
